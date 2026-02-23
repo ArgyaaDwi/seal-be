@@ -9,11 +9,6 @@ use Laravel\Socialite\Facades\Socialite;
 
 class OAuthController extends Controller
 {
-    // public function redirect()
-    // {
-
-    //     return Socialite::driver('google')->stateless()->redirect();
-    // }
     public function redirect()
     {
         $url = Socialite::driver('google')->stateless()->redirect()->getTargetUrl();
